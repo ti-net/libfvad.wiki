@@ -11,3 +11,5 @@ export PKG_CONFIG_PATH=/usr/libfvad/lib/pkgconfig:$PKG_CONFIG_PATH
 ./configure --prefix=/usr/libfvad --enable-examples --disable-shared --enable-static
 
 make && make install
+
+cp examples/fvadwav /usr/local/bin/fvadwav
